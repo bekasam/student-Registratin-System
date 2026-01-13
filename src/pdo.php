@@ -1,0 +1,1 @@
+<?php $config=require __DIR__.'/config.php'; $db=$config['db']; $pdo=new PDO('mysql:host='.$db['host'].';dbname='.$db['dbname'].';charset='.$db['charset'],$db['user'],$db['pass']);

@@ -1,0 +1,1 @@
+<?php class CourseController{public function home(){render('home.php');} public function catalog(){render('catalog.php');} public function section($id){render('section.php');} public function enroll(){echo '{}';} public function dashboard(){render('dashboard.php');}}

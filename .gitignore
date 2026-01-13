@@ -1,0 +1,15 @@
+# Ignore config files with secrets
+config/config.php
+config/mail.php
+
+# Ignore logs
+logs/
+*.log
+
+# Ignore OS / IDE files
+.DS_Store
+.idea/
+.vscode/
+
+# Ignore uploads (if any)
+uploads/

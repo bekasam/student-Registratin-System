@@ -1,0 +1,1 @@
+<?php class AdminController{public function __construct(){} public function courses(){render('admin/courses.php');} public function createCourse(){render('admin/create_course.php');}}

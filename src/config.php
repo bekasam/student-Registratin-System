@@ -1,0 +1,1 @@
+<?php return ['db'=>['host'=>'127.0.0.1','dbname'=>'srs','user'=>'srsuser','pass'=>'srspassword','charset'=>'utf8mb4'], 'app'=>['base_url'=>'http://localhost:8000']];

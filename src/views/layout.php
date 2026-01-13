@@ -1,0 +1,1 @@
+<html><body><?php require $viewFile; ?></body></html>

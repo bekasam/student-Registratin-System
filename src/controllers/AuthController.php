@@ -1,0 +1,1 @@
+<?php class AuthController{public function login(){render('login.php');} public function doLogin(){echo 'login';}}

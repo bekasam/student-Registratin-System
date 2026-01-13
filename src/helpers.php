@@ -1,0 +1,1 @@
+<?php session_start(); function render($v,$p=[]){extract($p); require __DIR__.'/views/layout.php';}
