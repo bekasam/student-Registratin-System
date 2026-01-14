@@ -25,7 +25,6 @@ The system follows MVC architecture and Scrum methodology.
 5. Run using Apache (XAMPP)
 
 ## Team
-- Metekia
-- Team Member 2
-- Team Member 3
+-  Metekia scrum master
+-  Bekele developer
 "# student-Registratin-System" 
